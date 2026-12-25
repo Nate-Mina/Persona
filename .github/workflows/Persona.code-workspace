@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "ShhQL",
+			"path": "../../../Shhql/ShhQL"
+		}
+	],
+	"settings": {}
+}
