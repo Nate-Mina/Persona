@@ -6,6 +6,10 @@
 		{
 			"name": "ShhQL",
 			"path": "../../../Shhql/ShhQL"
+		},
+		{
+			"name": "AREyasure",
+			"path": "../../../areyasure/AREyasure"
 		}
 	],
 	"settings": {}

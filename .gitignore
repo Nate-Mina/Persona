@@ -30,3 +30,4 @@ installer/7zsfx.nupkg
 # installer/Sabrina-Setup.exe
 # installer/SabrinaBundle.zip
 # installer/7za.exe
+.github/workflows/Persona.code-workspace
